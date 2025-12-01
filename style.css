@@ -1,7 +1,8 @@
 @import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
 
 *{
-   
+   font-family: "Montserrat", sans-serif;
+
 }
 
 h1{
@@ -119,7 +120,7 @@ li a i:hover{
 }
 
 .carousel h1{
-    font-family: ru;
+  
     position: relative;
     margin-top: 20px;
     left: 5%;
@@ -275,7 +276,7 @@ h3 {
     font-size: 40px;    
     margin-top: 80px;
     text-align: center;
-    font-family: ru;
+    
 }
 
 .top-trend{
@@ -324,7 +325,7 @@ justify-content: center;
 }
 
 .typ{
-    font-family: ru;
+   
     margin-top: 100px;
 }
 
@@ -336,4 +337,6 @@ justify-content: center;
 .ty h3{
     font-size: 25px;
 }
+
+
 
